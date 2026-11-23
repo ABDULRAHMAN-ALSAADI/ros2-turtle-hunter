@@ -1,0 +1,9 @@
+[0.027s] Invoking command in '/home/kambe/ros2_ws_biggner/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kambe/ros2_ws_biggner/install/my_py_pkg:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_demos:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_bringup:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_tools:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_teleop:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_labs:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kambe/ros2_ws_biggner/build/my_cpp_pkg -- -j8 -l8
+[0.067s] [31mCMake Error at CMakeLists.txt:12:
+[0.067s]   Parse error.  Expected a command name, got unquoted argument with text
+[0.067s]   "/*".
+[0.067s] 
+[0.068s] [0m
+[0.068s] -- Configuring incomplete, errors occurred!
+[0.069s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.337s] Invoked command in '/home/kambe/ros2_ws_biggner/build/my_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kambe/ros2_ws_biggner/install/my_py_pkg:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_demos:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_bringup:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_tools:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_teleop:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_labs:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kambe/ros2_ws_biggner/build/my_cpp_pkg -- -j8 -l8

@@ -1,0 +1,18 @@
+[0.026s] Invoking command in '/home/kambe/ros2_ws_biggner/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kambe/ros2_ws_biggner/install/my_py_pkg:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_demos:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_bringup:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_tools:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_teleop:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_labs:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kambe/ros2_ws_biggner/build/my_cpp_pkg -- -j8 -l8
+[0.052s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.288s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.322s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.333s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.347s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.363s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.436s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.438s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.506s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.585s] -- Found example_interfaces: 0.12.1 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[0.647s] [31mCMake Error at CMakeLists.txt:24 (ament_target_dependenices):
+[0.647s]   Unknown CMake command "ament_target_dependenices".
+[0.647s] 
+[0.647s] [0m
+[0.647s] -- Configuring incomplete, errors occurred!
+[0.653s] gmake: *** [Makefile:349: cmake_check_build_system] Error 1
+[0.655s] Invoked command in '/home/kambe/ros2_ws_biggner/build/my_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kambe/ros2_ws_biggner/install/my_py_pkg:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_demos:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_bringup:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_tools:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_teleop:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_labs:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kambe/ros2_ws_biggner/build/my_cpp_pkg -- -j8 -l8

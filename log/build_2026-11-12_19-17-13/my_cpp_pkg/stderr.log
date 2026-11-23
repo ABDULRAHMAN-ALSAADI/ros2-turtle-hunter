@@ -1,0 +1,4 @@
+[01m[K/home/kambe/ros2_ws_biggner/src/my_cpp_pkg/src/number_counter.cpp:[m[K In member function ‘[01m[Kvoid number_counter::[01;32m[KcallbackNumber[m[K(example_interfaces::msg::Int64_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/kambe/ros2_ws_biggner/src/my_cpp_pkg/src/number_counter.cpp:24:73:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   24 |     void callbackNumber([01;35m[Kconst example_interfaces::msg::Int64::SharedPtr msg[m[K)
+      |                         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K

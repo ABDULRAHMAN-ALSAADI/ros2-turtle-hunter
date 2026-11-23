@@ -1,0 +1,30 @@
+[0.025s] Invoking command in '/home/kambe/ros2_ws_biggner/build/my_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kambe/ros2_ws_biggner/install/my_py_pkg:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_demos:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_bringup:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_tools:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_teleop:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_labs:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kambe/ros2_ws_biggner/build/my_cpp_pkg -- -j8 -l8
+[0.058s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.353s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.404s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.417s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.435s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.456s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.545s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.547s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.633s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.753s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[0.753s]   By not providing "Findexample_interfaes.cmake" in CMAKE_MODULE_PATH this
+[0.753s]   project has asked CMake to find a package configuration file provided by
+[0.753s]   "example_interfaes", but CMake did not find one.
+[0.753s] 
+[0.753s]   Could not find a package configuration file provided by "example_interfaes"
+[0.753s]   with any of the following names:
+[0.753s] 
+[0.753s]     example_interfaesConfig.cmake
+[0.753s]     example_interfaes-config.cmake
+[0.754s] 
+[0.754s]   Add the installation prefix of "example_interfaes" to CMAKE_PREFIX_PATH or
+[0.754s]   set "example_interfaes_DIR" to a directory containing one of the above
+[0.754s]   files.  If "example_interfaes" provides a separate development package or
+[0.754s]   SDK, be sure it has been installed.
+[0.754s] 
+[0.754s] [0m
+[0.754s] -- Configuring incomplete, errors occurred!
+[0.760s] gmake: *** [Makefile:308: cmake_check_build_system] Error 1
+[0.762s] Invoked command in '/home/kambe/ros2_ws_biggner/build/my_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kambe/ros2_ws_biggner/install/my_py_pkg:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_demos:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_bringup:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_tools:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_teleop:/home/kambe/xeducation-agentic-robotics-ros2-course/raise_ros2_ws/install/raise2026_labs:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kambe/ros2_ws_biggner/build/my_cpp_pkg -- -j8 -l8
