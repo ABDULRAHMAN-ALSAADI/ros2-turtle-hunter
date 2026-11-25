@@ -288,6 +288,80 @@ add_two_ints_server/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_server.dir/build.make CMakeFiles/add_two_ints_server.dir/build
 .PHONY : add_two_ints_server/fast
 
+#=============================================================================
+# Target rules for targets named add_two_ints_client_no_oop
+
+# Build rule for target.
+add_two_ints_client_no_oop: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 add_two_ints_client_no_oop
+.PHONY : add_two_ints_client_no_oop
+
+# fast build rule for target.
+add_two_ints_client_no_oop/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_no_oop.dir/build.make CMakeFiles/add_two_ints_client_no_oop.dir/build
+.PHONY : add_two_ints_client_no_oop/fast
+
+#=============================================================================
+# Target rules for targets named add_two_ints_client_oop
+
+# Build rule for target.
+add_two_ints_client_oop: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 add_two_ints_client_oop
+.PHONY : add_two_ints_client_oop
+
+# fast build rule for target.
+add_two_ints_client_oop/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_oop.dir/build.make CMakeFiles/add_two_ints_client_oop.dir/build
+.PHONY : add_two_ints_client_oop/fast
+
+src/add_two_ints_client_no_oop.o: src/add_two_ints_client_no_oop.cpp.o
+.PHONY : src/add_two_ints_client_no_oop.o
+
+# target to build an object file
+src/add_two_ints_client_no_oop.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_no_oop.dir/build.make CMakeFiles/add_two_ints_client_no_oop.dir/src/add_two_ints_client_no_oop.cpp.o
+.PHONY : src/add_two_ints_client_no_oop.cpp.o
+
+src/add_two_ints_client_no_oop.i: src/add_two_ints_client_no_oop.cpp.i
+.PHONY : src/add_two_ints_client_no_oop.i
+
+# target to preprocess a source file
+src/add_two_ints_client_no_oop.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_no_oop.dir/build.make CMakeFiles/add_two_ints_client_no_oop.dir/src/add_two_ints_client_no_oop.cpp.i
+.PHONY : src/add_two_ints_client_no_oop.cpp.i
+
+src/add_two_ints_client_no_oop.s: src/add_two_ints_client_no_oop.cpp.s
+.PHONY : src/add_two_ints_client_no_oop.s
+
+# target to generate assembly for a file
+src/add_two_ints_client_no_oop.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_no_oop.dir/build.make CMakeFiles/add_two_ints_client_no_oop.dir/src/add_two_ints_client_no_oop.cpp.s
+.PHONY : src/add_two_ints_client_no_oop.cpp.s
+
+src/add_two_ints_client_oop.o: src/add_two_ints_client_oop.cpp.o
+.PHONY : src/add_two_ints_client_oop.o
+
+# target to build an object file
+src/add_two_ints_client_oop.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_oop.dir/build.make CMakeFiles/add_two_ints_client_oop.dir/src/add_two_ints_client_oop.cpp.o
+.PHONY : src/add_two_ints_client_oop.cpp.o
+
+src/add_two_ints_client_oop.i: src/add_two_ints_client_oop.cpp.i
+.PHONY : src/add_two_ints_client_oop.i
+
+# target to preprocess a source file
+src/add_two_ints_client_oop.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_oop.dir/build.make CMakeFiles/add_two_ints_client_oop.dir/src/add_two_ints_client_oop.cpp.i
+.PHONY : src/add_two_ints_client_oop.cpp.i
+
+src/add_two_ints_client_oop.s: src/add_two_ints_client_oop.cpp.s
+.PHONY : src/add_two_ints_client_oop.s
+
+# target to generate assembly for a file
+src/add_two_ints_client_oop.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_oop.dir/build.make CMakeFiles/add_two_ints_client_oop.dir/src/add_two_ints_client_oop.cpp.s
+.PHONY : src/add_two_ints_client_oop.cpp.s
+
 src/add_two_ints_server.o: src/add_two_ints_server.cpp.o
 .PHONY : src/add_two_ints_server.o
 
@@ -471,6 +545,8 @@ help:
 	@echo "... test"
 	@echo "... my_cpp_pkg_uninstall"
 	@echo "... uninstall"
+	@echo "... add_two_ints_client_no_oop"
+	@echo "... add_two_ints_client_oop"
 	@echo "... add_two_ints_server"
 	@echo "... cpp_node"
 	@echo "... nodee2"
@@ -478,6 +554,12 @@ help:
 	@echo "... number_publisher"
 	@echo "... robot_news_station"
 	@echo "... smartphone"
+	@echo "... src/add_two_ints_client_no_oop.o"
+	@echo "... src/add_two_ints_client_no_oop.i"
+	@echo "... src/add_two_ints_client_no_oop.s"
+	@echo "... src/add_two_ints_client_oop.o"
+	@echo "... src/add_two_ints_client_oop.i"
+	@echo "... src/add_two_ints_client_oop.s"
 	@echo "... src/add_two_ints_server.o"
 	@echo "... src/add_two_ints_server.i"
 	@echo "... src/add_two_ints_server.s"

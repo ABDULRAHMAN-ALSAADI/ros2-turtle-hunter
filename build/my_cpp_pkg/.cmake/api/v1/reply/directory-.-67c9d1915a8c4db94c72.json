@@ -36,13 +36,13 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 35,
+				"line" : 41,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 47,
+				"line" : 55,
 				"parent" : 0
 			},
 			{
@@ -232,7 +232,7 @@
 				"cpp_node"
 			],
 			"targetId" : "cpp_node::@6890427a1f51a3e7e1df",
-			"targetIndex" : 1,
+			"targetIndex" : 3,
 			"type" : "target"
 		},
 		{
@@ -241,7 +241,7 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "cpp_node::@6890427a1f51a3e7e1df",
-				"index" : 1
+				"index" : 3
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"
@@ -255,7 +255,7 @@
 				"nodee2"
 			],
 			"targetId" : "nodee2::@6890427a1f51a3e7e1df",
-			"targetIndex" : 3,
+			"targetIndex" : 5,
 			"type" : "target"
 		},
 		{
@@ -264,7 +264,7 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "nodee2::@6890427a1f51a3e7e1df",
-				"index" : 3
+				"index" : 5
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"
@@ -278,7 +278,7 @@
 				"robot_news_station"
 			],
 			"targetId" : "robot_news_station::@6890427a1f51a3e7e1df",
-			"targetIndex" : 6,
+			"targetIndex" : 8,
 			"type" : "target"
 		},
 		{
@@ -287,7 +287,7 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "robot_news_station::@6890427a1f51a3e7e1df",
-				"index" : 6
+				"index" : 8
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"
@@ -301,7 +301,7 @@
 				"smartphone"
 			],
 			"targetId" : "smartphone::@6890427a1f51a3e7e1df",
-			"targetIndex" : 7,
+			"targetIndex" : 9,
 			"type" : "target"
 		},
 		{
@@ -310,7 +310,7 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "smartphone::@6890427a1f51a3e7e1df",
-				"index" : 7
+				"index" : 9
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"
@@ -324,7 +324,7 @@
 				"number_publisher"
 			],
 			"targetId" : "number_publisher::@6890427a1f51a3e7e1df",
-			"targetIndex" : 5,
+			"targetIndex" : 7,
 			"type" : "target"
 		},
 		{
@@ -333,7 +333,7 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "number_publisher::@6890427a1f51a3e7e1df",
-				"index" : 5
+				"index" : 7
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"
@@ -347,7 +347,7 @@
 				"number_counter"
 			],
 			"targetId" : "number_counter::@6890427a1f51a3e7e1df",
-			"targetIndex" : 4,
+			"targetIndex" : 6,
 			"type" : "target"
 		},
 		{
@@ -356,7 +356,7 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "number_counter::@6890427a1f51a3e7e1df",
-				"index" : 4
+				"index" : 6
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"
@@ -370,7 +370,7 @@
 				"add_two_ints_server"
 			],
 			"targetId" : "add_two_ints_server::@6890427a1f51a3e7e1df",
-			"targetIndex" : 0,
+			"targetIndex" : 2,
 			"type" : "target"
 		},
 		{
@@ -379,7 +379,53 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "add_two_ints_server::@6890427a1f51a3e7e1df",
+				"index" : 2
+			},
+			"destination" : "lib/my_cpp_pkg",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/my_cpp_pkg",
+			"paths" : 
+			[
+				"add_two_ints_client_no_oop"
+			],
+			"targetId" : "add_two_ints_client_no_oop::@6890427a1f51a3e7e1df",
+			"targetIndex" : 0,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "add_two_ints_client_no_oop::@6890427a1f51a3e7e1df",
 				"index" : 0
+			},
+			"destination" : "lib/my_cpp_pkg",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/my_cpp_pkg",
+			"paths" : 
+			[
+				"add_two_ints_client_oop"
+			],
+			"targetId" : "add_two_ints_client_oop::@6890427a1f51a3e7e1df",
+			"targetIndex" : 1,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "add_two_ints_client_oop::@6890427a1f51a3e7e1df",
+				"index" : 1
 			},
 			"destination" : "lib/my_cpp_pkg",
 			"type" : "cxxModuleBmi"

@@ -7,6 +7,8 @@
 /home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/number_publisher.dir
 /home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/number_counter.dir
 /home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/add_two_ints_server.dir
+/home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/add_two_ints_client_no_oop.dir
+/home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/add_two_ints_client_oop.dir
 /home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/test.dir
 /home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/edit_cache.dir
 /home/kambe/ros2_ws_biggner/build/my_cpp_pkg/CMakeFiles/rebuild_cache.dir

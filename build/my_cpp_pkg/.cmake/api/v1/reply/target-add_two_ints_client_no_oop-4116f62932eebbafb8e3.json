@@ -2,7 +2,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "number_publisher"
+			"path" : "add_two_ints_client_no_oop"
 		}
 	],
 	"backtrace" : 1,
@@ -64,19 +64,19 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 26,
+				"line" : 35,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 35,
+				"line" : 41,
 				"parent" : 0
 			},
 			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 27,
+				"line" : 36,
 				"parent" : 0
 			},
 			{
@@ -665,7 +665,7 @@
 			]
 		}
 	],
-	"id" : "number_publisher::@6890427a1f51a3e7e1df",
+	"id" : "add_two_ints_client_no_oop::@6890427a1f51a3e7e1df",
 	"install" : 
 	{
 		"destinations" : 
@@ -1169,8 +1169,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "number_publisher",
-	"nameOnDisk" : "number_publisher",
+	"name" : "add_two_ints_client_no_oop",
+	"nameOnDisk" : "add_two_ints_client_no_oop",
 	"paths" : 
 	{
 		"build" : ".",
@@ -1191,7 +1191,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "src/number_publisher.cpp",
+			"path" : "src/add_two_ints_client_no_oop.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],
