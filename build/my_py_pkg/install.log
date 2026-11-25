@@ -5,9 +5,11 @@
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/robot_news_station.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/number_publisher.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/add_two_ints_client_oop.py
+/home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/rectangle_area.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/arm_news_station.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/add_two_ints_server.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/second_number_counter.py
+/home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/hardware_status_publisher.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/number_counter.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/add_two_ints_client_no_oop.py
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/__init__.cpython-312.pyc
@@ -17,9 +19,11 @@
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/robot_news_station.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/number_publisher.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/add_two_ints_client_oop.cpython-312.pyc
+/home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/rectangle_area.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/arm_news_station.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/add_two_ints_server.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/second_number_counter.cpython-312.pyc
+/home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/hardware_status_publisher.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/number_counter.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__pycache__/add_two_ints_client_no_oop.cpython-312.pyc
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/share/ament_index/resource_index/packages/my_py_pkg
@@ -35,10 +39,12 @@
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/add_two_ints_client_oop
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/add_two_ints_server
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/arm_news_station
+/home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/hardware_status_publisher
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/node2
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/number_counter
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/number_publisher
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/py_node
+/home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/rectangle_area
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/robot_news_station
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/second_number_counter
 /home/kambe/ros2_ws_biggner/install/my_py_pkg/lib/my_py_pkg/smartphone

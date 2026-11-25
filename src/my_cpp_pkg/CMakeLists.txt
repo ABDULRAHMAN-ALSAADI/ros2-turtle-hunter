@@ -9,6 +9,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(example_interfaces REQUIRED)
+find_package(my_robot_interfaces REQUIRED)
 
 
 add_executable(cpp_node src/my_first_node.cpp) # Creates an executable named cpp_node from the source file my_first_node.cpp.
@@ -38,6 +39,12 @@ ament_target_dependencies(add_two_ints_client_no_oop rclcpp example_interfaces)
 add_executable(add_two_ints_client_oop src/add_two_ints_client_oop.cpp)
 ament_target_dependencies(add_two_ints_client_oop rclcpp example_interfaces)
 
+add_executable(hardware_status_publisher src/hardware_status_publisher.cpp)
+ament_target_dependencies(hardware_status_publisher rclcpp my_robot_interfaces)
+
+add_executable(rectangle_area src/rectangle_area.cpp)
+ament_target_dependencies(rectangle_area rclcpp my_robot_interfaces)
+
 install(TARGETS
   cpp_node
   nodee2
@@ -48,6 +55,8 @@ install(TARGETS
   add_two_ints_server
   add_two_ints_client_no_oop
   add_two_ints_client_oop
+  hardware_status_publisher
+  rectangle_area
   DESTINATION lib/${PROJECT_NAME} # Installs the cpp_node executable to the lib/my_cpp_pkg directory in the install space.
 
   )

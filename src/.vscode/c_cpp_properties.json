@@ -7,7 +7,8 @@
       },
       "includePath": [
         "/opt/ros/jazzy/include/**",
-        "/usr/include/**"
+        "/usr/include/**",
+        "/home/kambe/ros2_ws_biggner/install/my_robot_interfaces/include/**"
       ],
       "name": "ros2",
       "intelliSenseMode": "gcc-x64",

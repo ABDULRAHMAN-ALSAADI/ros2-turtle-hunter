@@ -314,6 +314,32 @@ add_two_ints_client_oop/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_client_oop.dir/build.make CMakeFiles/add_two_ints_client_oop.dir/build
 .PHONY : add_two_ints_client_oop/fast
 
+#=============================================================================
+# Target rules for targets named hardware_status_publisher
+
+# Build rule for target.
+hardware_status_publisher: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 hardware_status_publisher
+.PHONY : hardware_status_publisher
+
+# fast build rule for target.
+hardware_status_publisher/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hardware_status_publisher.dir/build.make CMakeFiles/hardware_status_publisher.dir/build
+.PHONY : hardware_status_publisher/fast
+
+#=============================================================================
+# Target rules for targets named rectangle_area
+
+# Build rule for target.
+rectangle_area: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rectangle_area
+.PHONY : rectangle_area
+
+# fast build rule for target.
+rectangle_area/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rectangle_area.dir/build.make CMakeFiles/rectangle_area.dir/build
+.PHONY : rectangle_area/fast
+
 src/add_two_ints_client_no_oop.o: src/add_two_ints_client_no_oop.cpp.o
 .PHONY : src/add_two_ints_client_no_oop.o
 
@@ -385,6 +411,30 @@ src/add_two_ints_server.s: src/add_two_ints_server.cpp.s
 src/add_two_ints_server.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/add_two_ints_server.dir/build.make CMakeFiles/add_two_ints_server.dir/src/add_two_ints_server.cpp.s
 .PHONY : src/add_two_ints_server.cpp.s
+
+src/hardware_status_publisher.o: src/hardware_status_publisher.cpp.o
+.PHONY : src/hardware_status_publisher.o
+
+# target to build an object file
+src/hardware_status_publisher.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hardware_status_publisher.dir/build.make CMakeFiles/hardware_status_publisher.dir/src/hardware_status_publisher.cpp.o
+.PHONY : src/hardware_status_publisher.cpp.o
+
+src/hardware_status_publisher.i: src/hardware_status_publisher.cpp.i
+.PHONY : src/hardware_status_publisher.i
+
+# target to preprocess a source file
+src/hardware_status_publisher.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hardware_status_publisher.dir/build.make CMakeFiles/hardware_status_publisher.dir/src/hardware_status_publisher.cpp.i
+.PHONY : src/hardware_status_publisher.cpp.i
+
+src/hardware_status_publisher.s: src/hardware_status_publisher.cpp.s
+.PHONY : src/hardware_status_publisher.s
+
+# target to generate assembly for a file
+src/hardware_status_publisher.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hardware_status_publisher.dir/build.make CMakeFiles/hardware_status_publisher.dir/src/hardware_status_publisher.cpp.s
+.PHONY : src/hardware_status_publisher.cpp.s
 
 src/my_first_node.o: src/my_first_node.cpp.o
 .PHONY : src/my_first_node.o
@@ -482,6 +532,30 @@ src/number_publisher.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/number_publisher.dir/build.make CMakeFiles/number_publisher.dir/src/number_publisher.cpp.s
 .PHONY : src/number_publisher.cpp.s
 
+src/rectangle_area.o: src/rectangle_area.cpp.o
+.PHONY : src/rectangle_area.o
+
+# target to build an object file
+src/rectangle_area.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rectangle_area.dir/build.make CMakeFiles/rectangle_area.dir/src/rectangle_area.cpp.o
+.PHONY : src/rectangle_area.cpp.o
+
+src/rectangle_area.i: src/rectangle_area.cpp.i
+.PHONY : src/rectangle_area.i
+
+# target to preprocess a source file
+src/rectangle_area.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rectangle_area.dir/build.make CMakeFiles/rectangle_area.dir/src/rectangle_area.cpp.i
+.PHONY : src/rectangle_area.cpp.i
+
+src/rectangle_area.s: src/rectangle_area.cpp.s
+.PHONY : src/rectangle_area.s
+
+# target to generate assembly for a file
+src/rectangle_area.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rectangle_area.dir/build.make CMakeFiles/rectangle_area.dir/src/rectangle_area.cpp.s
+.PHONY : src/rectangle_area.cpp.s
+
 src/robot_news_station.o: src/robot_news_station.cpp.o
 .PHONY : src/robot_news_station.o
 
@@ -549,9 +623,11 @@ help:
 	@echo "... add_two_ints_client_oop"
 	@echo "... add_two_ints_server"
 	@echo "... cpp_node"
+	@echo "... hardware_status_publisher"
 	@echo "... nodee2"
 	@echo "... number_counter"
 	@echo "... number_publisher"
+	@echo "... rectangle_area"
 	@echo "... robot_news_station"
 	@echo "... smartphone"
 	@echo "... src/add_two_ints_client_no_oop.o"
@@ -563,6 +639,9 @@ help:
 	@echo "... src/add_two_ints_server.o"
 	@echo "... src/add_two_ints_server.i"
 	@echo "... src/add_two_ints_server.s"
+	@echo "... src/hardware_status_publisher.o"
+	@echo "... src/hardware_status_publisher.i"
+	@echo "... src/hardware_status_publisher.s"
 	@echo "... src/my_first_node.o"
 	@echo "... src/my_first_node.i"
 	@echo "... src/my_first_node.s"
@@ -575,6 +654,9 @@ help:
 	@echo "... src/number_publisher.o"
 	@echo "... src/number_publisher.i"
 	@echo "... src/number_publisher.s"
+	@echo "... src/rectangle_area.o"
+	@echo "... src/rectangle_area.i"
+	@echo "... src/rectangle_area.s"
 	@echo "... src/robot_news_station.o"
 	@echo "... src/robot_news_station.i"
 	@echo "... src/robot_news_station.s"
