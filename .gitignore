@@ -1,3 +1,3 @@
 secrets.env
 *.log
-/home/kambe/ros2_ws_biggner/src/.vscode
+.vscode/
