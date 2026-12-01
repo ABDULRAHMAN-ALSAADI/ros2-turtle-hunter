@@ -3,7 +3,11 @@
   "output_dir": "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_generator_type_description/my_robot_interfaces",
   "idl_tuples": [
     "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:msg/HardwareStatus.idl",
-    "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:srv/ComputeRectangleArea.idl"
+    "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:srv/ComputeRectangleArea.idl",
+    "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:msg/LedPanelState.idl",
+    "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:srv/SetLed.idl",
+    "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:msg/LedStateArray.idl",
+    "/home/kambe/ros2_ws_biggner/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces:srv/SetLedPanel.idl"
   ],
   "include_paths": [
     "service_msgs:/opt/ros/jazzy/share/service_msgs",

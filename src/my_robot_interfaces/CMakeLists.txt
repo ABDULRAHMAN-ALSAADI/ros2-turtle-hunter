@@ -16,7 +16,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 
    "msg/HardwareStatus.msg"
    "srv/ComputeRectangleArea.srv"
-
+   "msg/LedPanelState.msg"
+   "srv/SetLed.srv"
+   "msg/LedStateArray.msg"
+   "srv/SetLedPanel.srv"
   )
 
 

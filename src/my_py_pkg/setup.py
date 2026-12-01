@@ -37,6 +37,9 @@ setup(
             "add_two_ints_client_oop = my_py_pkg.add_two_ints_client_oop:main",
             "hardware_status_publisher = my_py_pkg.hardware_status_publisher:main",
             "rectangle_area = my_py_pkg.rectangle_area:main",
+            "led_panel_state_publisher = my_py_pkg.led_panel_state_publisher:main",
+            "led_panel = my_py_pkg.led_panel:main",
+            "led_battery = my_py_pkg.led_battery:main",
         ],
     },
 )

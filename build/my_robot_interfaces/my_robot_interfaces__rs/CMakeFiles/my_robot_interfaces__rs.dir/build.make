@@ -87,6 +87,10 @@ rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: /opt/ros/jazzy/share/ro
 rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: /opt/ros/jazzy/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
 rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: rosidl_adapter/my_robot_interfaces/msg/HardwareStatus.idl
 rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: rosidl_adapter/my_robot_interfaces/srv/ComputeRectangleArea.idl
+rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: rosidl_adapter/my_robot_interfaces/msg/LedPanelState.idl
+rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: rosidl_adapter/my_robot_interfaces/srv/SetLed.idl
+rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: rosidl_adapter/my_robot_interfaces/msg/LedStateArray.idl
+rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: rosidl_adapter/my_robot_interfaces/srv/SetLedPanel.idl
 rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
 rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 rosidl_generator_rs/my_robot_interfaces/rust/src/lib.rs: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
