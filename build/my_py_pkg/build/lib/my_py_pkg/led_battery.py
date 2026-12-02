@@ -60,7 +60,7 @@ class BatteryNode(Node):  # Node class name
     def callback_call_set_led(self, future):
         response: SetLedPanel.Response = future.result()  # we get the response
         if response.success:  # we print the log here
-            self.get_logger().info("LED turened on..")
+            self.get_logger().info("LED state was changed..")
         else:
             self.get_logger().info("LED not changed..")
 

@@ -8,8 +8,14 @@ class number_publisher : public rclcpp::Node
   public:
   number_publisher() : Node("number_publisher")
   {
+    this->declare_parameter("number", 1);
+    this->declare_parameter("timer_period", 1.0);
+    number_ = this->get_parameter("number").as_int();
+    timer_period_ = this->get_parameter("timer_period").as_double();
+
     publisher_ = this->create_publisher<example_interfaces::msg::Int64>("number", 10);
-    timer_ = this->create_wall_timer(0.5s, std::bind(&number_publisher::publishNumber, this));
+    timer_ = this->create_wall_timer(std::chrono::duration<double>(timer_period_),
+     std::bind(&number_publisher::publishNumber, this));
     RCLCPP_INFO(this->get_logger(), "Number publishing has been started...");
 
   }
@@ -18,11 +24,13 @@ class number_publisher : public rclcpp::Node
     void publishNumber()
     {
       auto msg = example_interfaces::msg::Int64();
-      msg.data = 1;
+      msg.data = number_;
       publisher_->publish(msg);
     }
     rclcpp::Publisher<example_interfaces::msg::Int64>::SharedPtr publisher_;
     rclcpp::TimerBase::SharedPtr timer_;
+    int number_;
+    double timer_period_;
 
 };
 

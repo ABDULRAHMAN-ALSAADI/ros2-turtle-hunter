@@ -7,8 +7,10 @@ using namespace std::chrono_literals;
 class RobotNewsStation : public rclcpp::Node
 {
   public:
-    RobotNewsStation() : Node("robot_news_station"), robot_name_ (" R2D2 ")
+    RobotNewsStation() : Node("robot_news_station")
     {
+      this->declare_parameter("robot_name", "R2D2");
+      robot_name_ = this->get_parameter("robot_name").as_string();
       publisher_ = this->create_publisher<example_interfaces::msg::String>("robot_news", 10);
       timer_ =this->create_wall_timer(0.5s, std::bind(&RobotNewsStation::publishNews, this));
       RCLCPP_INFO(this->get_logger(), "Robot News Station has been started");
@@ -18,7 +20,7 @@ class RobotNewsStation : public rclcpp::Node
     void publishNews()
     {
       auto msg = example_interfaces::msg::String();
-      msg.data = std::string("Hi, this is") + robot_name_ + std::string("from the robot news station.");
+      msg.data = std::string("Hi, this is ") + robot_name_ + std::string(" from the robot news station.");
       publisher_->publish(msg);
     }
     std::string robot_name_;

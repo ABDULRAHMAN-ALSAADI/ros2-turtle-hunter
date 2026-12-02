@@ -8,8 +8,10 @@ from my_robot_interfaces.srv import SetLedPanel
 class LedPanelNode(Node):  # our node class name
     def __init__(self):
         super().__init__("led_panel")  # our node name
+        # we declare the parameter with the name and the default value
+        self.declare_parameter("led_states", [0, 0, 0])
         # we made an array with 3 spaces which is 0,1,2 with the name led_states
-        self.led_states_ = [0, 0, 0]
+        self.led_states_ = self.get_parameter("led_states").value
         self.led_states_pub_ = self.create_publisher(
             # Here we add the interface name then the topic name then the Q size or hz
             LedStateArray, "led_panel_state", 10)
