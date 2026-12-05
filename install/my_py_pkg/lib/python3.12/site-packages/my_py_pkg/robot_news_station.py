@@ -8,13 +8,15 @@ class RobotNewsStation(Node):
     def __init__(self):
         super().__init__("Robot_News_Station")
         self.robot_name_ = " C3P0 "
+        self.declare_parameter("robot_name", self.robot_name_)
+        self.robot_name_ = self.get_parameter("robot_name").get_parameter_value().string_value
         self.publisher_ = self.create_publisher(String, "robot_news", 10)
         self.timer_ = self.create_timer(0.5, self.publish_news)
         self.get_logger().info("Robot News Station has been started.")
 
     def publish_news(self):
         msg = String()
-        msg.data = "Hi, this is" + self.robot_name_ + "fromt the robot news station."
+        msg.data = "Hi, this is " + self.robot_name_ + " from the robot news station."
         self.publisher_.publish(msg)
 
 
