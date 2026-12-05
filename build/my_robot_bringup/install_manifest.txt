@@ -1,11 +1,7 @@
 /home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//launch/robot_names.launch.xml
 /home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//launch/number_app.launch.xml
-/home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/robot_4.yaml
-/home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/robot_5.yaml
-/home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/robot_3.yaml
+/home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/robot_names.yaml
 /home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/number_app.yaml
-/home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/robot_1.yaml
-/home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup//config/robot_2.yaml
 /home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup
 /home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup
 /home/kambe/ros2_ws_biggner/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.sh

@@ -1,6 +1,6 @@
 <launch>
   <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_giskard">
-    <param from="$(find-pkg-share my_robot_bringup)/config/robot_1.yaml"/>
+    <param from="$(find-pkg-share my_robot_bringup)/config/robot_names.yaml"/>
 
     #if you didn't do a yaml file, you can also set the parameter like this:
     <!-- <param name="robot_name" value="giskard" /> -->
@@ -8,19 +8,19 @@
   </node>
 
   <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_bb8">
-    <param from="$(find-pkg-share my_robot_bringup)/config/robot_2.yaml"/>
+    <param from="$(find-pkg-share my_robot_bringup)/config/robot_names.yaml"/>
   </node>
 
   <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_daneel">
-    <param from="$(find-pkg-share my_robot_bringup)/config/robot_3.yaml"/>
+    <param from="$(find-pkg-share my_robot_bringup)/config/robot_names.yaml"/>
   </node>
 
   <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_lander">
-    <param from="$(find-pkg-share my_robot_bringup)/config/robot_4.yaml"/>
+    <param from="$(find-pkg-share my_robot_bringup)/config/robot_names.yaml"/>
   </node>
 
   <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_c3po">
-    <param from="$(find-pkg-share my_robot_bringup)/config/robot_5.yaml"/>
+    <param from="$(find-pkg-share my_robot_bringup)/config/robot_names.yaml"/>
   </node>
 
   <node pkg="my_py_pkg" exec="smartphone" name="smartphone">
