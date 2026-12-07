@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "turtle_hunter_interfaces__rs",
+		"source" : "/home/kambe/ros2_ws_biggner/build/turtle_hunter_interfaces/turtle_hunter_interfaces__rs"
+	}
+}

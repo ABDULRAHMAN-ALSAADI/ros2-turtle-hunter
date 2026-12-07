@@ -1,0 +1,76 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "turtle_hunter_interfaces/msg/TurtleArray",
+      "fields": [
+        {
+          "name": "turtles",
+          "type": {
+            "type_id": 145,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "turtle_hunter_interfaces/msg/Turtle"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "turtle_hunter_interfaces/msg/Turtle",
+        "fields": [
+          {
+            "name": "name",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "x",
+            "type": {
+              "type_id": 10,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "y",
+            "type": {
+              "type_id": 10,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "theta",
+            "type": {
+              "type_id": 10,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "turtle_hunter_interfaces/msg/TurtleArray",
+      "hash_string": "RIHS01_88c61d12de93ee6c9ba6a1e06ad1cd650cd51076031370a2e654a214a3a88e63"
+    },
+    {
+      "type_name": "turtle_hunter_interfaces/msg/Turtle",
+      "hash_string": "RIHS01_d493a8abbcb2c137ab0d1426a7f4ce9b0e9b9cf17e609792314b5855e0555424"
+    }
+  ]
+}

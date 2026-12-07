@@ -1,0 +1,8 @@
+{
+  "package_name": "turtle_hunter_interfaces",
+  "non_idl_tuples": [
+    "/home/kambe/ros2_ws_biggner/src/turtle_hunter_interfaces:msg/TurtleArray.msg",
+    "/home/kambe/ros2_ws_biggner/src/turtle_hunter_interfaces:msg/Turtle.msg",
+    "/home/kambe/ros2_ws_biggner/src/turtle_hunter_interfaces:srv/CatchTurtle.srv"
+  ]
+}

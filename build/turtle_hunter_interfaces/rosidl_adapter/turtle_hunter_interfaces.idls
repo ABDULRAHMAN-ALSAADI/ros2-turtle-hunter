@@ -1,0 +1,3 @@
+/home/kambe/ros2_ws_biggner/build/turtle_hunter_interfaces/rosidl_adapter/turtle_hunter_interfaces:msg/TurtleArray.idl
+/home/kambe/ros2_ws_biggner/build/turtle_hunter_interfaces/rosidl_adapter/turtle_hunter_interfaces:msg/Turtle.idl
+/home/kambe/ros2_ws_biggner/build/turtle_hunter_interfaces/rosidl_adapter/turtle_hunter_interfaces:srv/CatchTurtle.idl
