@@ -4,7 +4,7 @@
 
 ![ROS 2 Jazzy](https://img.shields.io/badge/ROS%202-Jazzy-22314e?logo=ros) ![Python](https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white) ![Simulation](https://img.shields.io/badge/Simulation-Turtlesim-2bb7b5) ![Experiments](https://img.shields.io/badge/Experiments-7-16804b)
 
-A hands-on robotics software project by **Abdulrahman Alsaadi**, developed while learning ROS 2. An autonomous hunter selects nearby stationary targets, approaches them using closed-loop proportional control, and requests their removal through asynchronous services. The project goes beyond a basic Turtlesim exercise by instrumenting, benchmarking and stress-testing the complete system.
+A hands-on robotics software project, developed while learning ROS 2. An autonomous hunter selects nearby stationary targets, approaches them using closed-loop proportional control, and requests their removal through asynchronous services. The project goes beyond a basic Turtlesim exercise by instrumenting, benchmarking and stress-testing the complete system.
 
 | Endurance captures | Sustained throughput | Average hunt | Observed capacity violations |
 |:---:|:---:|:---:|:---:|
