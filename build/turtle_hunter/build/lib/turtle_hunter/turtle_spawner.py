@@ -10,6 +10,7 @@ from turtlesim.srv import Kill
 from turtle_hunter_interfaces.srv import CatchTurtle
 import time
 from rclpy.executors import ExternalShutdownException
+import math
 
 
 class TurtleSpawner(Node):
@@ -18,6 +19,9 @@ class TurtleSpawner(Node):
         self.total_spawned_ = 0
         self.total_captured_ = 0
         self.pending_spawns_ = 0
+        self.declare_parameter("random_seed", 42)
+        self.random_seed_ = self.get_parameter("random_seed").value
+        self.random_generator_ = random.Random(self.random_seed_)
         self.start_time_ = time.monotonic()
         self.services_client_ = self.create_client(Spawn, "/spawn")
         self.declare_parameter("spawn_period", 3.5)
@@ -53,9 +57,15 @@ class TurtleSpawner(Node):
         self.counter_ += 1
 
         request = Spawn.Request()
-        request.x = random.uniform(self.spawn_min_, self.spawn_max_)
-        request.y = random.uniform(self.spawn_min_, self.spawn_max_)
-        request.theta = random.uniform(0.0, 2 * 3.14159)
+        request.x = self.random_generator_.uniform(
+            self.spawn_min_, self.spawn_max_
+        )
+        request.y = self.random_generator_.uniform(
+            self.spawn_min_, self.spawn_max_
+        )
+        request.theta = self.random_generator_.uniform(
+            0.0, 2 * math.pi
+        )
         request.name = f"turtle_{self.counter_}"
 
         self.pending_spawns_ += 1

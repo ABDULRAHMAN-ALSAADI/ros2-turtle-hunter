@@ -5,6 +5,7 @@
     spawn_max: 10.0
     max_alive_turtles: 10
     stats_period: 10.0
+    random_seed: 42
 
 /turtle_controller:
   ros__parameters:

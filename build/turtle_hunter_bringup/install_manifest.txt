@@ -1,4 +1,12 @@
 /home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//launch/turtle_hunter.launch.xml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//launch/turtle_hunter_aggressive.launch.xml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//launch/turtle_hunter_smooth.launch.xml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//launch/turtle_hunter_baseline.launch.xml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//launch/turtle_hunter_fast.launch.xml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//config/turtle_hunter_baseline.yaml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//config/turtle_hunter_fast.yaml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//config/turtle_hunter_smooth.yaml
+/home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//config/turtle_hunter_aggressive.yaml
 /home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/turtle_hunter_bringup//config/turtle_hunter.yaml
 /home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/ament_index/resource_index/package_run_dependencies/turtle_hunter_bringup
 /home/kambe/ros2_ws_biggner/install/turtle_hunter_bringup/share/ament_index/resource_index/parent_prefix_path/turtle_hunter_bringup
