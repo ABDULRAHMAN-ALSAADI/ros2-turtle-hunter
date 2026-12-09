@@ -13,6 +13,12 @@ The six short tests were reported by the project author. The seventh (endurance)
 
 **Important:** in the benchmarked code the negative angular limit is always −4.0 rad/s. These are the configured positive limits, not symmetric magnitude limits. The control implementation was intentionally preserved during repository organization.
 
+## Simulation recordings
+
+[Baseline](../docs/media/baseline.mp4) · [Fast](../docs/media/fast.mp4) · [Aggressive](../docs/media/aggressive.mp4)
+
+These are author-provided demonstrations; the benchmark measurements below are separate reported trials, not measurements extracted from the video files.
+
 ## Results
 
 See [results.csv](results.csv) for the six reported trials and derived metrics.
