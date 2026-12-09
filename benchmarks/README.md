@@ -15,7 +15,7 @@ The six short tests were reported by the project author. The seventh (endurance)
 
 ## Simulation recordings
 
-[Baseline](../docs/media/baseline.mp4) · [Fast](../docs/media/fast.mp4) · [Aggressive](../docs/media/aggressive.mp4)
+[Baseline](https://raw.githubusercontent.com/ABDULRAHMAN-ALSAADI/ros2-turtle-hunter/main/docs/media/baseline.mp4) · [Fast](https://raw.githubusercontent.com/ABDULRAHMAN-ALSAADI/ros2-turtle-hunter/main/docs/media/fast.mp4) · [Aggressive](https://raw.githubusercontent.com/ABDULRAHMAN-ALSAADI/ros2-turtle-hunter/main/docs/media/aggressive.mp4)
 
 These are author-provided demonstrations; the benchmark measurements below are separate reported trials, not measurements extracted from the video files.
 

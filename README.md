@@ -16,11 +16,11 @@ A hands-on robotics software project, developed while learning ROS 2. An autonom
 
 ## Simulation demonstrations
 
-Watch the original Turtlesim recordings of three controller profiles. Each video opens the corresponding MP4 on GitHub, where it can be viewed or downloaded.
+Watch the original Turtlesim recordings of three controller profiles. Each video opens the original MP4 directly, bypassing GitHub's file-preview size limit. Depending on your browser, it will play or download.
 
 | Baseline · A | Fast · B | Aggressive · C |
 |:---:|:---:|:---:|
-| [![Watch baseline](https://img.shields.io/badge/▶_Watch-Baseline-527a9a?style=for-the-badge)](docs/media/baseline.mp4) | [![Watch fast](https://img.shields.io/badge/▶_Watch-Fast-167d8d?style=for-the-badge)](docs/media/fast.mp4) | [![Watch aggressive](https://img.shields.io/badge/▶_Watch-Aggressive-16804b?style=for-the-badge)](docs/media/aggressive.mp4) |
+| [![Watch baseline](https://img.shields.io/badge/▶_Watch-Baseline-527a9a?style=for-the-badge)](https://raw.githubusercontent.com/ABDULRAHMAN-ALSAADI/ros2-turtle-hunter/main/docs/media/baseline.mp4) | [![Watch fast](https://img.shields.io/badge/▶_Watch-Fast-167d8d?style=for-the-badge)](https://raw.githubusercontent.com/ABDULRAHMAN-ALSAADI/ros2-turtle-hunter/main/docs/media/fast.mp4) | [![Watch aggressive](https://img.shields.io/badge/▶_Watch-Aggressive-16804b?style=for-the-badge)](https://raw.githubusercontent.com/ABDULRAHMAN-ALSAADI/ros2-turtle-hunter/main/docs/media/aggressive.mp4) |
 | 40.34 captures/min (normal) | 56.47 normal / 84.71 stress | 57.02 normal / 111.93 stress |
 
 The numbers are from the separate recorded benchmark results, not measurements extracted from these clips. See [video index and controller settings](docs/media/README.md) for details.
