@@ -1,5 +1,0 @@
-[31mCMake Error at CMakeLists.txt:24 (ament_target_dependenices):
-  Unknown CMake command "ament_target_dependenices".
-
-[0m
-gmake: *** [Makefile:349: cmake_check_build_system] Error 1

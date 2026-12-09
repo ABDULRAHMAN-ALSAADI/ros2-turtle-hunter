@@ -1,3 +1,0 @@
-[console_scripts]
-turtle_controller_node = turtle_hunter.turtle_controller:main
-turtle_spawner_node = turtle_hunter.turtle_spawner:main

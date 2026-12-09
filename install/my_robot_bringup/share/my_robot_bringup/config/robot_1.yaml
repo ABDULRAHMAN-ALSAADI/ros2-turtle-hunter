@@ -1,3 +1,0 @@
-/robot_news_station_giskard:
-  ros__parameters:
-    robot_name: "giskard"

@@ -1,11 +1,10 @@
 <launch>
+  <arg name="config_file" default="$(find-pkg-share turtle_hunter_bringup)/config/turtle_hunter_fast.yaml"/>
   <node pkg="turtle_hunter" exec="turtle_spawner_node" name="turtle_spawner" output="screen">
-    <param from="$(find-pkg-share turtle_hunter_bringup)/config/turtle_hunter_fast.yaml"/>
+    <param from="$(var config_file)"/>
   </node>
-  <node pkg="turtle_hunter" exec="turtle_controller_node" name="turtle_controller">
-    <param from="$(find-pkg-share turtle_hunter_bringup)/config/turtle_hunter_fast.yaml"/>
+  <node pkg="turtle_hunter" exec="turtle_controller_node" name="turtle_controller" output="screen">
+    <param from="$(var config_file)"/>
   </node>
-  <node pkg="turtlesim" exec="turtlesim_node" name="turtlesim"></node>
-
-
+  <node pkg="turtlesim" exec="turtlesim_node" name="turtlesim" output="screen"/>
 </launch>

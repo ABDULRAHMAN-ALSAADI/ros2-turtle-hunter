@@ -3,7 +3,7 @@
 <package format="3">
   <name>turtle_hunter_interfaces</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Custom target messages and capture service for Turtle Hunter.</description>
   <maintainer email="abdulrahmansaadallah0w0@gmail.com">kambe</maintainer>
   <license>Apache-2.0</license>
 

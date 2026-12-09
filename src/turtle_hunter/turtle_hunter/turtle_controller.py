@@ -256,7 +256,7 @@ class TurtleControllerNode(Node):
             f"-----------------------------"
         )
         if final_report:
-            print(report)
+            print(report, flush=True)
         else:
             self.get_logger().info(report)
 
@@ -274,7 +274,7 @@ def main(args=None):
         if node is not None:
             node.publish_statistics(final_report=True)
             node.destroy_node()
-            rclpy.try_shutdown()
+        rclpy.try_shutdown()
 
 
 if __name__ == '__main__':

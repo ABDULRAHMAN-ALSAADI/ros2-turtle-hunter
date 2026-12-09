@@ -1,3 +1,0 @@
-float64 temperarture
-bool are_motors_ready
-string debug_message

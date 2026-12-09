@@ -3,7 +3,7 @@
 <package format="3">
   <name>turtle_hunter</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Autonomous target selection, proportional motion control and asynchronous target management.</description>
   <maintainer email="abdulrahmansaadallah0w0@gmail.com">kambe</maintainer>
   <license>apache-2.0</license>
 

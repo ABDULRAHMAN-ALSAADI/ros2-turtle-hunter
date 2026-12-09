@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='kambe',
     maintainer_email='abdulrahmansaadallah0w0@gmail.com',
-    description='TODO: Package description',
+    description='Autonomous target selection, motion control and asynchronous target management.',
     license='apache-2.0',
     extras_require={
         'test': [

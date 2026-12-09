@@ -1,0 +1,7 @@
+profile,name,workload,spawn_period_s,max_alive,seed,spawned,captured,elapsed_s,avg_hunt_s,distance_units,captures_per_min,capture_ratio_pct,distance_per_capture
+A,Baseline,normal,1,10,42,88,80,119,1.4,119.43,40.34,90.91,1.4929
+B,Fast,normal,1,10,42,118,112,119,0.97,228.75,56.47,94.92,2.0424
+C,Aggressive,normal,1,10,42,118,113,118.9,0.95,327.8,57.02,95.76,2.9009
+D,Smooth,normal,1,10,42,63,53,118.9,2.15,90.05,26.75,84.13,1.6991
+B,Fast,stress,0.1,20,42,188,168,119,0.64,163.95,84.71,89.36,0.9759
+C,Aggressive,stress,0.1,20,42,242,222,119,0.46,228.79,111.93,91.74,1.0306

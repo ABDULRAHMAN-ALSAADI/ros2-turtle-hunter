@@ -1,3 +1,14 @@
-secrets.env
-*.log
+build/
+install/
+log/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
 .vscode/
+.idea/
+*.log
+.env
+.env.*
+secrets.env
